@@ -1,7 +1,7 @@
 A simple FPS overlay for OBS Studio that displays your recording status as its FPS or a circle without showing up in the video. Customizable + Supports Hotkeys. (python addon - Win x64 only). Read the full description below for more info:
 
 
-
+---
 
 
 # REC FPS Indicator for OBS Studio
@@ -13,6 +13,7 @@ A tiny on-screen indicator for the **top-left corner** of your screen that shows
 - A hotkey you set shows/hides it (its in OBS's normal Hotkey settings)
 - Never appears in your recordings, and doesn't inject into games. (so it shouldn't crash them or trip anti-cheat.)
 
+
 ---
 
 ## ⚠️ IMPORTANT
@@ -21,6 +22,7 @@ A tiny on-screen indicator for the **top-left corner** of your screen that shows
    Otherwise OBS may keep loading the old version of the script and/or it can cause other issues.
 
 - **In `Game capture` mode it should ONLY work if you're running the game as a borderless window NOT (Exclusive)Full screen** **Check     your in game settings→display for borderless window**
+
 ---
 
 ## How to install
@@ -60,7 +62,9 @@ or downloaded, extracted and reported the install you're good, **move on (to opt
 3. Drop **both files** (`OBSFPS.exe` and `obs_fps_overlay.py`) straight into that folder. Windows may ask for administrator permission.
 4. Double-click `obs_fps_overlay.py` to add it. It appears in the list with all its options, and the overlay app starts automatically.
 
+
 ---
+
 
 ## How to use & optional changes
 
@@ -83,7 +87,9 @@ for finding errors & issues... just leave it alone willya? (unless it dosen't wo
 
 if so:
 
+
 ---
+
 
 ## Troubleshooting
 **First off: Run your games in borderless/windowed fullscreen.** In true exclusive fullscreen, no external overlay can draw on top of the game. as mentioned above.
