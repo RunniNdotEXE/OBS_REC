@@ -43,7 +43,8 @@ or downloaded, extracted and reported the install you're good, **move on (to opt
 > ```
 > winget install 9NQ7512CXL7T
 > ```
-> **If 3.12 doesn't work for you, `py install 3.11` is the fallback command. (Older OBS versions need older Python versions)**
+> **If 3.12 doesn't work for you, `py install 3.11` is the fallback command.
+> (Older OBS versions need older Python versions so updating OBS is also highly recommended)**
 
 ### 2. Tell OBS where Python is
 
