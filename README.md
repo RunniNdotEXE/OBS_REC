@@ -37,13 +37,13 @@ Install **Python 3.12**:
 py install 3.12
 ```
 Run it in PowerShell or Command Prompt. If it says 3.12 is already installed,
-or downloaded, extracted and reported the install you're good, **move on (to option 2)
+or downloaded, extracted and reported the install you're good, **move on (to option 2)**
 
 > If `py` isn't recognized, install the Python install manager first, then run the command above again:
 > ```
 > winget install 9NQ7512CXL7T
 > ```
-> If 3.12 doesn't work for you, `py install 3.11` is the fallback.
+> **If 3.12 doesn't work for you, `py install 3.11` is the fallback command. (Older OBS versions need older Python versions)**
 
 ### 2. Tell OBS where Python is
 
